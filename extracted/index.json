@@ -11,7 +11,7 @@
     },
     "genact": {
       "assets": 66,
-      "commit": "cd409ac47ddcc1e4ce6980cd4e9390f03cbee04c",
+      "commit": "b81df670131034e4a80704317c26d050702c446b",
       "flavor": "rust",
       "items": 53338,
       "manifest": "genact/manifest.json",

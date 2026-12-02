@@ -813,7 +813,7 @@
     }
   },
   "repo": {
-    "commit": "cd409ac47ddcc1e4ce6980cd4e9390f03cbee04c",
+    "commit": "b81df670131034e4a80704317c26d050702c446b",
     "files_scanned": 68,
     "flavor": "rust",
     "name": "genact"
